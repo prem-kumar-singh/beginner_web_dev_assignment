@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f4f6fb">
+  <title>Prem Kumar | Personal Profile</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="page-shell">
+    <article class="card" id="profile-card" aria-labelledby="profile-name">
+      <div class="card-topline"><span class="eyebrow">PERSONAL PROFILE</span><span class="sparkle" aria-hidden="true">✦</span></div>
+      <img class="profile-picture" src="profile.jpg" alt="Portrait of Prem Kumar">
+      <h1 id="profile-name">Prem Kumar</h1>
+      <p class="role">Curious learner · Future web developer</p>
+      <p class="bio">I’m learning to turn ideas into useful things on the web, one line of code at a time.</p>
+      <p class="status" id="status" aria-live="polite"><span class="status-dot" aria-hidden="true"></span><span id="status-text">Status: Available for projects</span></p>
+      <div class="actions">
+        <button class="button button-primary" id="theme-button" type="button" aria-pressed="false"><span aria-hidden="true">◐</span> Toggle Dark Mode</button>
+        <button class="button button-secondary" id="status-button" type="button">Change Status</button>
+      </div>
+      <div class="follow-row">
+        <span class="follow-label">Support my journey</span>
+        <button class="follow-button" id="follow-button" type="button" aria-label="Follow Prem Kumar"><span aria-hidden="true">＋</span> Follow <span class="follow-count" id="follow-count">0</span></button>
+      </div>
+      <form class="custom-status" id="status-form">
+        <label for="custom-status-input">Write a status</label>
+        <div class="input-row"><input id="custom-status-input" type="text" maxlength="60" placeholder="What are you working on?" autocomplete="off"><button class="send-button" type="submit">Set</button></div>
+      </form>
+      <p class="card-footer"><span aria-hidden="true">✳</span> Building something new every day</p>
+    </article>
+    <p class="page-note">A little corner of the internet by Prem Kumar</p>
+  </main>
+</body>
+</html>
